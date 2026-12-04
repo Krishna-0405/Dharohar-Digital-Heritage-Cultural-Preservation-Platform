@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive regional heritage trail map and location-based site directory.">
+  <title>Interactive Map &amp; Locations — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="map" aria-labelledby="map-heading">
+      <h2 id="map-heading">Interactive Map &amp; Location-Based Heritage Guide</h2>
+      <p>Find nearby monuments, curated walking trails, transit access, and geographical coordinates.</p>
+
+      <form action="#map" method="get">
+        <label for="location-input">Enter City, District, Trail, or Coordinates:</label>
+        <input id="location-input" name="location" type="text" placeholder="e.g., Riverbank, Metro, 26.9124, or Fort">
+
+        <label for="radius-select">Search Radius:</label>
+        <select id="radius-select" name="radius_km">
+          <option value="2">Within 2 km (Walking Trail)</option>
+          <option value="5" selected>Within 5 km (Local Town)</option>
+          <option value="25">Within 25 km (District)</option>
+          <option value="100">Within 100 km (Regional)</option>
+        </select>
+
+        <button type="submit">Find Nearby Heritage</button>
+      </form>
+
+      <figure>
+        <img src="media/heritage-trail-map.jpg" alt="Regional heritage map plotting Suryagarh Hill Fort, Kaveri Temple, Clock Tower, Folk Museum, and Neemwadi Stepwell" usemap="#heritage-sites-map" width="640" height="360">
+        <figcaption>Clickable heritage map: select any landmark on the map or click a site in the directory below.</figcaption>
+      </figure>
+
+      <p id="map-selected-info" class="status-banner">Select a landmark pin on the map or browse the coordinate directory below.</p>
+
+      <map name="heritage-sites-map">
+        <area shape="circle" coords="140,95,40" href="explore.html#site-fort" alt="Suryagarh Hill Fort">
+        <area shape="circle" coords="310,190,40" href="explore.html#site-temple" alt="Kaveri Stone Temple">
+        <area shape="circle" coords="390,145,35" href="explore.html#site-monument" alt="Chandni Clock Tower">
+        <area shape="circle" coords="480,220,35" href="explore.html#site-museum" alt="Regional Folk Museum">
+        <area shape="circle" coords="560,115,35" href="explore.html#site-stepwell" alt="Neemwadi Stepwell">
+      </map>
+
+      <h3>Location-Based Heritage Directory &amp; Walking Trails</h3>
+      <table>
+        <caption>Heritage Site Coordinates, Transit Access, and Trail Grouping</caption>
+        <thead>
+          <tr>
+            <th scope="col">Site Name</th>
+            <th scope="col">Latitude / Longitude</th>
+            <th scope="col">Nearest Transit</th>
+            <th scope="col">Curated Trail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="explore.html#site-fort">Suryagarh Hill Fort</a></td>
+            <td>26.9124° N, 75.7873° E</td>
+            <td>North Gate Bus Stop (400 m)</td>
+            <td>Royal Ridge Trail</td>
+          </tr>
+          <tr>
+            <td><a href="explore.html#site-temple">Kaveri Stone Temple</a></td>
+            <td>11.1271° N, 78.6569° E</td>
+            <td>River Ghat Ferry Pier (150 m)</td>
+            <td>Sacred Riverbank Walk</td>
+          </tr>
+          <tr>
+            <td><a href="explore.html#site-monument">Chandni Clock Tower</a></td>
+            <td>28.6562° N, 77.2410° E</td>
+            <td>Old Bazaar Metro (200 m)</td>
+            <td>Civic &amp; Guild Heritage Walk</td>
+          </tr>
+          <tr>
+            <td><a href="explore.html#site-museum">Regional Folk Museum</a></td>
+            <td>28.6490° N, 77.2485° E</td>
+            <td>Cultural Precinct Station (300 m)</td>
+            <td>Civic &amp; Guild Heritage Walk</td>
+          </tr>
+          <tr>
+            <td><a href="explore.html#site-stepwell">Neemwadi Stepwell</a></td>
+            <td>26.9410° N, 75.8315° E</td>
+            <td>East Tehsil Junction (1.8 km)</td>
+            <td>Ancient Water Architecture Route</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="events.html">&larr; Previous: Cultural Events</a>
+      <a href="index.html">Home</a>
+      <a href="virtual-tours.html">Next: Virtual Heritage Tours &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

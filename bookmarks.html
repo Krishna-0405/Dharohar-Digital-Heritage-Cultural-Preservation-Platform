@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your bookmarked heritage places and personal trip notes.">
+  <title>My Bookmarks — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="bookmarks" aria-labelledby="bookmarks-heading">
+      <h2 id="bookmarks-heading">My Bookmarked Heritage Places</h2>
+      <p>Keep track of favourite monuments, edit personal trip notes, or add new sites from <a href="explore.html">Explore Heritage Sites</a>.</p>
+
+      <table>
+        <caption>Saved Heritage Bookmarks</caption>
+        <thead>
+          <tr>
+            <th scope="col">Saved Place / Event</th>
+            <th scope="col">Category</th>
+            <th scope="col">Personal Note</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="explore.html#site-fort">Suryagarh Hill Fort</a></td>
+            <td>Fort</td>
+            <td>Visit early morning for Dawn Heritage Walk.</td>
+            <td>Saved</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="community.html">&larr; Previous: Community Contributions</a>
+      <a href="index.html">Home</a>
+      <a href="report.html">Next: Report Preservation Concerns &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

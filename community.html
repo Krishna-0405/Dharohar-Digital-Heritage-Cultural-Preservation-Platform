@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upload heritage photos, share local stories, and document lesser-known heritage sites.">
+  <title>Community Contributions — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="community" aria-labelledby="community-heading">
+      <h2 id="community-heading">Community Contributions</h2>
+      <p>Help preserve local memory by uploading archival or recent photographs, sharing family and neighborhood stories, and documenting lesser-known heritage sites. Submissions enter the <a href="admin.html">Admin Verification Queue</a>.</p>
+
+      <section aria-labelledby="upload-media-heading">
+        <h3 id="upload-media-heading">Upload Heritage Photographs &amp; Videos</h3>
+        <form action="#community" method="post" enctype="multipart/form-data">
+          <p>
+            <label for="media-site">Select Related Site or Event:</label><br>
+            <select id="media-site" name="site_ref">
+              <option value="suryagarh-fort">Suryagarh Hill Fort</option>
+              <option value="kaveri-temple">Kaveri Stone Temple</option>
+              <option value="chandni-tower">Chandni Clock Tower</option>
+              <option value="folk-museum">Regional Folk Museum</option>
+              <option value="neemwadi-stepwell">Neemwadi Stepwell</option>
+              <option value="other">Other / New Site</option>
+            </select>
+          </p>
+          <p>
+            <label for="media-files">Choose Photos or Videos:</label><br>
+            <input id="media-files" name="media_files" type="file" accept="image/*,video/*" multiple required>
+          </p>
+          <p>
+            <label for="media-caption">Caption &amp; Year Taken:</label><br>
+            <input id="media-caption" name="caption" type="text" required placeholder="e.g., Old photograph of the East Gate taken in 1978">
+          </p>
+          <p>
+            <label for="media-contributor">Your Name (for attribution):</label><br>
+            <input id="media-contributor" name="contributor" type="text" required>
+          </p>
+          <p>
+            <label>
+              <input type="checkbox" name="license_agree" required>
+              I confirm I hold rights to share this media for non-commercial heritage preservation.
+            </label>
+          </p>
+          <button type="submit">Submit Photographs / Videos</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="share-story-heading">
+        <h3 id="share-story-heading">Share a Local Historical Story or Oral Tradition</h3>
+        <form action="#community" method="post">
+          <p>
+            <label for="story-title">Story Title:</label><br>
+            <input id="story-title" name="story_title" type="text" required placeholder="e.g., Memories of the Monsoon Boat Procession">
+          </p>
+          <p>
+            <label for="story-era">Approximate Decade or Era:</label><br>
+            <input id="story-era" name="story_era" type="text" placeholder="e.g., 1950s or Late 19th Century">
+          </p>
+          <p>
+            <label for="story-body">Your Story / Oral History:</label><br>
+            <textarea id="story-body" name="story_body" rows="5" cols="60" required placeholder="Write the local legend, family memory, or historical account..."></textarea>
+          </p>
+          <p>
+            <label for="story-author">Contributor Name &amp; Locality:</label><br>
+            <input id="story-author" name="story_author" type="text" required>
+          </p>
+          <button type="submit">Submit Local Story</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="new-site-heading">
+        <h3 id="new-site-heading">Document a Lesser-Known Heritage Site</h3>
+        <form action="#community" method="post" enctype="multipart/form-data">
+          <p>
+            <label for="new-site-name">Site Name:</label><br>
+            <input id="new-site-name" name="site_name" type="text" required placeholder="e.g., Old Banyan Shrine or Stone Milestone #12">
+          </p>
+          <p>
+            <label for="new-site-type">Site Category:</label><br>
+            <select id="new-site-type" name="site_type">
+              <option value="monument">Monument / Memorial</option>
+              <option value="temple">Temple / Sacred Grove</option>
+              <option value="fort">Fort / Watchtower</option>
+              <option value="lesser-known">Stepwell / Tank / Canal</option>
+              <option value="lesser-known">Historic Residence / Haveli</option>
+              <option value="lesser-known">Stone Inscription / Boundary Marker</option>
+            </select>
+          </p>
+          <p>
+            <label for="new-site-location">Address or GPS Coordinates:</label><br>
+            <input id="new-site-location" name="site_location" type="text" required placeholder="Village/Ward name and coordinates if known">
+          </p>
+          <p>
+            <label for="new-site-history">Historical Significance &amp; Description:</label><br>
+            <textarea id="new-site-history" name="site_history" rows="4" cols="60" required></textarea>
+          </p>
+          <p>
+            <label for="new-site-photo">Attach Site Photo:</label><br>
+            <input id="new-site-photo" name="site_photo" type="file" accept="image/*">
+          </p>
+          <button type="submit">Submit Site for Verification</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="recent-contrib-heading">
+        <h3 id="recent-contrib-heading">Recent Community Submissions</h3>
+        <ul id="community-recent-list"></ul>
+      </section>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="assistant.html">&larr; Previous: AI Heritage Assistant</a>
+      <a href="index.html">Home</a>
+      <a href="bookmarks.html">Next: My Bookmarks &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

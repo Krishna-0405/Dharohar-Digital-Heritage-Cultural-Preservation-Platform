@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital platform to document, preserve, and promote local heritage sites, cultural events, traditional arts, and historical archives.">
+  <title>Dharohar — Home | Local Heritage Preservation &amp; Cultural Archive Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="search" aria-labelledby="search-heading">
+      <h2 id="search-heading">Search Heritage Sites, Stories &amp; Events</h2>
+      <form action="explore.html" method="get">
+        <label for="global-search">Search keyword:</label>
+        <input id="global-search" name="q" type="search" placeholder="Search monuments, temples, forts, festivals, or eras...">
+
+        <label for="search-category">Category:</label>
+        <select id="search-category" name="category">
+          <option value="all">All Categories</option>
+          <option value="monument">Historical Monuments</option>
+          <option value="temple">Temples &amp; Sacred Sites</option>
+          <option value="fort">Forts &amp; Citadels</option>
+          <option value="museum">Museums &amp; Collections</option>
+          <option value="lesser-known">Lesser-Known Heritage Sites</option>
+        </select>
+
+        <label for="search-region">Location / District:</label>
+        <input id="search-region" name="region" type="text" placeholder="e.g., Old Town, Riverbend, North District">
+
+        <button type="submit">Search Heritage</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Regional Heritage Highlights</h2>
+      <p>Start exploring local monuments, sacred architecture, and living cultural crafts across the region.</p>
+
+      <div class="portal-grid">
+        <article class="portal-card">
+          <figure>
+            <img src="media/suryagarh-fort.jpg" alt="Stone ramparts and arched entrance of Suryagarh Hill Fort at sunrise" width="480" height="270">
+            <figcaption>Suryagarh Hill Fort (14th Century CE)</figcaption>
+          </figure>
+          <h3>Explore Monuments, Temples &amp; Forts</h3>
+          <p>Discover verified historical landmarks, visiting hours, architectural notes, and lesser-known sites.</p>
+          <a class="portal-link" href="explore.html">Open Heritage Explorer &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <figure>
+            <img src="media/kaveri-temple.jpg" alt="Ancient granite pillars and ghats of Kaveri Stone Temple" width="480" height="270">
+            <figcaption>Kaveri Stone Temple &amp; River Ghats</figcaption>
+          </figure>
+          <h3>Virtual Tours &amp; Interactive Maps</h3>
+          <p>Take narrated walkthroughs and navigate curated walking trails across riverbanks and hill ridges.</p>
+          <a class="portal-link" href="map.html">View Trail Map &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <figure>
+            <img src="media/traditional-arts-museum.jpg" alt="Indigo hand-block textiles and terracotta pottery showcase" width="480" height="270">
+            <figcaption>Living Crafts &amp; Regional Museum</figcaption>
+          </figure>
+          <h3>Traditional Arts &amp; Cultural Festivals</h3>
+          <p>Meet regional artisans, explore natural indigo dyeing and pottery, and track upcoming festivals.</p>
+          <a class="portal-link" href="events.html">See Cultural Events &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="directory-heading">
+      <h2 id="directory-heading">Platform Directory — Traverse All Sections</h2>
+      <p>Use the links below to jump directly to any module of the Dharohar preservation platform.</p>
+
+      <div class="portal-grid">
+        <article class="portal-card">
+          <h3>Historical Archives</h3>
+          <p>Read translated stone inscriptions, royal land grants, and oral history recordings.</p>
+          <a class="portal-link" href="archives.html">Open Archives &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>Virtual Heritage Tours</h3>
+          <p>Watch narrated heritage video tours and read accessible chapter transcripts.</p>
+          <a class="portal-link" href="virtual-tours.html">Start Virtual Tour &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>Traditional Art &amp; Culture</h3>
+          <p>Celebrate hand-block indigo textiles, terracotta acoustic drums, and Baul folk traditions.</p>
+          <a class="portal-link" href="arts-culture.html">Explore Living Arts &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>AI Heritage Assistant</h3>
+          <p>Ask questions about historical dates, walking trails, and local legends in multiple modes.</p>
+          <a class="portal-link" href="assistant.html">Ask AI Assistant &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>Community Contributions</h3>
+          <p>Upload archival photographs, share neighborhood stories, and document lesser-known sites.</p>
+          <a class="portal-link" href="community.html">Contribute Now &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>My Bookmarks</h3>
+          <p>Review your saved monuments, edit personal trip notes, and plan heritage visits.</p>
+          <a class="portal-link" href="bookmarks.html">View Bookmarks &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>Report Preservation Concerns</h3>
+          <p>Alert conservation teams about structural cracks, water seepage, vandalism, or neglect.</p>
+          <a class="portal-link" href="report.html">Report Concern &rarr;</a>
+        </article>
+
+        <article class="portal-card">
+          <h3>Admin &amp; Curator Dashboard</h3>
+          <p>Verify community submissions, publish new sites or events, and monitor preservation alerts.</p>
+          <a class="portal-link" href="admin.html">Open Admin Portal &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="admin.html">&larr; Previous: Admin Dashboard</a>
+      <a href="explore.html">Next: Explore Heritage Sites &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

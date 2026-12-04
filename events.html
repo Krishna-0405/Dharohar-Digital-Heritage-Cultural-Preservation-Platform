@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover upcoming cultural festivals, heritage walks, craft fairs, and folk performances.">
+  <title>Cultural Events — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="events" aria-labelledby="events-heading">
+      <h2 id="events-heading">Cultural Event Listings &amp; Upcoming Festivals</h2>
+      <p>Discover traditional festivals, heritage walks, craft exhibitions, and classical performances happening across the region.</p>
+
+      <table>
+        <caption>Upcoming Cultural Events &amp; Festivals</caption>
+        <thead>
+          <tr>
+            <th scope="col">Event / Festival</th>
+            <th scope="col">Date &amp; Time</th>
+            <th scope="col">Venue / Location</th>
+            <th scope="col">Category</th>
+            <th scope="col">Entry</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sharad Lantern &amp; River Aarti Festival</strong></td>
+            <td><time datetime="2026-12-18T17:30">18 Dec 2026, 5:30 PM</time></td>
+            <td><a href="explore.html#site-temple">Kaveri Temple Ghats</a></td>
+            <td>Traditional Festival</td>
+            <td>Free / Open to All</td>
+          </tr>
+          <tr>
+            <td><strong>Dawn Walk: Fort Architecture &amp; Cisterns</strong></td>
+            <td><time datetime="2026-12-20T06:30">20 Dec 2026, 6:30 AM</time></td>
+            <td><a href="explore.html#site-fort">Suryagarh Hill Fort Main Gate</a></td>
+            <td>Guided Heritage Walk</td>
+            <td>Registration Required</td>
+          </tr>
+          <tr>
+            <td><strong>Living Looms &amp; Terracotta Bazaar</strong></td>
+            <td><time datetime="2026-12-26T10:00">26–28 Dec 2026, 10:00 AM</time></td>
+            <td><a href="explore.html#site-monument">Central Market Square</a></td>
+            <td>Artisan Craft Fair</td>
+            <td>Free / Open to All</td>
+          </tr>
+          <tr>
+            <td><strong>Winter Folk Ballad &amp; Puppetry Evening</strong></td>
+            <td><time datetime="2027-01-05T18:00">05 Jan 2027, 6:00 PM</time></td>
+            <td><a href="explore.html#site-museum">Regional Folk Museum Courtyard</a></td>
+            <td>Folk Performing Arts</td>
+            <td>Community Pass</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Register for Event Reminders</h3>
+      <form action="#events" method="post">
+        <label for="event-select">Choose Event:</label>
+        <select id="event-select" name="event_id">
+          <option value="sharad-lantern">Sharad Lantern &amp; River Aarti Festival (18 Dec 2026)</option>
+          <option value="dawn-walk">Dawn Walk: Fort Architecture &amp; Cisterns (20 Dec 2026)</option>
+          <option value="living-looms">Living Looms &amp; Terracotta Bazaar (26 Dec 2026)</option>
+          <option value="folk-ballad">Winter Folk Ballad &amp; Puppetry Evening (05 Jan 2027)</option>
+        </select>
+
+        <label for="event-email">Your Email or Phone:</label>
+        <input id="event-email" name="contact" type="text" required placeholder="name@example.com">
+
+        <button type="submit">RSVP / Set Reminder</button>
+      </form>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="archives.html">&larr; Previous: Historical Archives</a>
+      <a href="index.html">Home</a>
+      <a href="map.html">Next: Interactive Map &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

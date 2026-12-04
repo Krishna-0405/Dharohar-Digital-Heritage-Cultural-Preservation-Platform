@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Historical chronicles, translated inscriptions, oral histories, and archival records.">
+  <title>Historical Archives — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="archives" aria-labelledby="archives-heading">
+      <h2 id="archives-heading">Historical Information Archives &amp; Local Stories</h2>
+      <p>Read verified historical chronicles, translated inscriptions, oral histories, and archival timelines.</p>
+
+      <article>
+        <h3>Chronicle: How Guilds Built the Riverbank Stone Embankments (1542 CE)</h3>
+        <p><time datetime="1542">1542 CE</time> — Translated from a bilingual stone stele preserved at the Regional Folk &amp; Epigraphy Museum.</p>
+        <blockquote>
+          <p>"Stonecutters, weavers, and boatmen of twelve settlements pooled grain and silver to raise the stepped ghats so floodwaters might spare the lower granaries."</p>
+        </blockquote>
+        <p><a href="explore.html#site-temple">Related Site: Kaveri Stone Temple &amp; Mandapa &rarr;</a></p>
+      </article>
+
+      <article>
+        <h3>Oral History: The Night Lanterns of Old Weaver's Alley</h3>
+        <p>Recorded from master weaver Smt. Rukmini Devi (Age 84), describing how families used indigo-dyed cloth signals during seasonal river fairs in the 1940s.</p>
+        <audio controls>
+          <source src="media/weavers-alley-oral-history.mp3" type="audio/mpeg">
+          <track kind="captions" src="media/weavers-alley-transcript.vtt" srclang="en" label="English Transcript">
+          Your browser does not support audio playback.
+        </audio>
+      </article>
+
+      <h3>Archival Records Index</h3>
+      <p>
+        <label for="archive-filter">Filter Archival Records:</label>
+        <input id="archive-filter" type="search" placeholder="Search by ID, year, title, or source...">
+      </p>
+
+      <table>
+        <caption>Catalogued Historical Manuscripts, Maps, and Inscriptions</caption>
+        <thead>
+          <tr>
+            <th scope="col">Archive ID</th>
+            <th scope="col">Title</th>
+            <th scope="col">Time Period</th>
+            <th scope="col">Format</th>
+            <th scope="col">Source / Collection</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ARC-101</td>
+            <td>Royal Copper-Plate Land Grant of Nandapur</td>
+            <td><time datetime="1084">1084 CE</time></td>
+            <td>Epigraphy &amp; Translation</td>
+            <td>Regional Epigraphy Museum</td>
+          </tr>
+          <tr>
+            <td>ARC-204</td>
+            <td>1872 Hand-Drawn Town Waterworks Map</td>
+            <td><time datetime="1872">1872 CE</time></td>
+            <td>Scanned Cartography</td>
+            <td>Municipal Record Office</td>
+          </tr>
+          <tr>
+            <td>ARC-319</td>
+            <td>Artisan Guild Ledger &amp; Dye Recipes</td>
+            <td><time datetime="1918">1918 CE</time></td>
+            <td>Digitized Manuscript</td>
+            <td>Community Family Archive</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="explore.html">&larr; Previous: Explore Heritage Sites</a>
+      <a href="index.html">Home</a>
+      <a href="events.html">Next: Cultural Events &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin and curator dashboard to manage heritage sites, verify community submissions, organize events, and monitor preservation alerts.">
+  <title>Admin &amp; Curator Dashboard — Dharohar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Dharohar — Digital Heritage &amp; Cultural Preservation Platform</h1>
+    <p>Documenting, preserving, and celebrating local monuments, historical archives, living traditions, and community stories.</p>
+
+    <div class="header-controls">
+      <form action="#language-switch" method="get" aria-label="Language selection">
+        <label for="language-select">Language:</label>
+        <select id="language-select" name="lang">
+          <option value="en" selected>English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+          <option value="bn">বাংলা (Bengali)</option>
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="kn">ಕನ್ನಡ (Kannada)</option>
+          <option value="ur">اردو (Urdu)</option>
+        </select>
+        <button type="submit">Switch Language</button>
+      </form>
+      <button type="button" id="theme-toggle" aria-pressed="false">🌙 Dark Mode</button>
+    </div>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Heritage Sites</a></li>
+        <li><a href="archives.html">Historical Archives</a></li>
+        <li><a href="events.html">Cultural Events</a></li>
+        <li><a href="map.html">Interactive Map</a></li>
+        <li><a href="virtual-tours.html">Virtual Tours</a></li>
+        <li><a href="arts-culture.html">Traditional Arts</a></li>
+        <li><a href="assistant.html">AI Assistant</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="bookmarks.html">My Bookmarks</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="admin" aria-labelledby="admin-heading">
+      <h2 id="admin-heading">Admin &amp; Curator Dashboard</h2>
+      <p>Manage verified heritage records, review and approve community submissions, organize cultural events, and monitor preservation reports.</p>
+
+      <h3>Platform Overview</h3>
+      <dl>
+        <dt>Published Heritage Sites</dt>
+        <dd id="kpi-sites">148 verified sites</dd>
+        <dt>Pending Community Submissions</dt>
+        <dd id="kpi-submissions">3 awaiting review</dd>
+        <dt>Active Preservation Alerts</dt>
+        <dd id="kpi-alerts">2 open inspections</dd>
+        <dt>Scheduled Cultural Events</dt>
+        <dd id="kpi-events">4 upcoming events</dd>
+      </dl>
+
+      <h3>Verify Community Submissions Queue</h3>
+      <table>
+        <caption>Pending User Contributions for Editorial Verification</caption>
+        <thead>
+          <tr>
+            <th scope="col">Submission ID</th>
+            <th scope="col">Type</th>
+            <th scope="col">Title / Summary</th>
+            <th scope="col">Submitted By</th>
+            <th scope="col">Date</th>
+            <th scope="col">Moderation Decision</th>
+          </tr>
+        </thead>
+        <tbody id="admin-submissions-body"></tbody>
+      </table>
+
+      <h3>Add or Update Heritage Site Record</h3>
+      <form id="admin-add-site-form" action="#admin" method="post">
+        <p>
+          <label for="admin-site-name">Site Title:</label><br>
+          <input id="admin-site-name" name="title" type="text" required>
+        </p>
+        <p>
+          <label for="admin-site-cat">Category:</label><br>
+          <select id="admin-site-cat" name="category">
+            <option value="monument">Historical Monument</option>
+            <option value="temple">Temple</option>
+            <option value="fort">Fort</option>
+            <option value="museum">Museum</option>
+            <option value="lesser-known">Lesser-Known Site</option>
+          </select>
+        </p>
+        <p>
+          <label for="admin-site-era">Historical Period / Date:</label><br>
+          <input id="admin-site-era" name="era" type="text" placeholder="e.g., 13th Century CE">
+        </p>
+        <p>
+          <label for="admin-site-desc">Verified Historical Description:</label><br>
+          <textarea id="admin-site-desc" name="description" rows="4" cols="60" required></textarea>
+        </p>
+        <button type="submit">Save Heritage Record</button>
+      </form>
+
+      <h3>Organize / Publish Cultural Event</h3>
+      <form id="admin-add-event-form" action="#admin" method="post">
+        <p>
+          <label for="admin-event-name">Event Name:</label><br>
+          <input id="admin-event-name" name="event_name" type="text" required>
+        </p>
+        <p>
+          <label for="admin-event-date">Event Date &amp; Time:</label><br>
+          <input id="admin-event-date" name="event_datetime" type="datetime-local" required>
+        </p>
+        <p>
+          <label for="admin-event-venue">Venue:</label><br>
+          <input id="admin-event-venue" name="event_venue" type="text" required>
+        </p>
+        <p>
+          <label for="admin-event-notes">Program Details:</label><br>
+          <textarea id="admin-event-notes" name="event_notes" rows="3" cols="60"></textarea>
+        </p>
+        <button type="submit">Publish Event Listing</button>
+      </form>
+
+      <h3>Monitor Preservation Reports &amp; Contributor Activity</h3>
+      <table>
+        <caption>Active Preservation Concerns &amp; Inspection Status</caption>
+        <thead>
+          <tr>
+            <th scope="col">Alert ID</th>
+            <th scope="col">Site</th>
+            <th scope="col">Reported Issue</th>
+            <th scope="col">Urgency</th>
+            <th scope="col">Assigned Inspector / Status</th>
+          </tr>
+        </thead>
+        <tbody id="admin-reports-body"></tbody>
+      </table>
+    </section>
+
+    <nav class="page-traversal" aria-label="Page traversal">
+      <a href="report.html">&larr; Previous: Report Preservation Concerns</a>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Next: Explore Heritage Sites &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Dharohar — Preserving Shared Heritage</h2>
+    <p>Open-access civic &amp; cultural preservation initiative. Community submissions are reviewed by local historians and conservation volunteers.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore Sites</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Contribute</a></li>
+        <li><a href="report.html">Report Damage</a></li>
+        <li><a href="admin.html">Admin Portal</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Dharohar Heritage Preservation Platform.</small></p>
+  </footer>
+
+</body>
+</html>
